@@ -1,5 +1,5 @@
 /* ================= VERSION ================= */
-const CACHE_NAME = "kitchen-manager-v8";
+const CACHE_NAME = "kitchen-manager-v9";
 
 /* ================= APP SHELL ================= */
 const APP_SHELL = [
