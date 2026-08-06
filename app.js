@@ -14,13 +14,13 @@
 
   /* ================= MASTER ITEMS ================= */
   const masterItems = {
-    Spices: ["Mirch/मिर्च","Haldi/हल्दी","Dhaniya/धनिया","Jeera/जीरा","Garam Masala","कड़ी पत्ता","बेसन"],
-    Oils: ["Mustard Oil 1L","Mustard Oil 5L","Refined Oil 1L"],
-    Grains: ["Rice/चावल","Atta/आटा","चना दाल","मूंग दाल","काली दाल"],
+    Spices: ["Mirch/मिर्च","Haldi/हल्दी","Dhaniya/ साबुत धनिया","Jeera/जीरा","Garam Masala","कड़ी पत्ता","बेसन","नमक","काली मिर्च","इलायची"],
+    Oils: ["Mustard Oil / सरसों तेल 1L","Mustard Oil / सरसों तेल 5L","Refined Oil 1L"],
+    Grains: ["Rice/चावल","Atta/आटा","चना दाल","मूंग दाल","काली मांह की दाल","धोई मुंगी","सोयाबीन की बड़ी","हरि मांगी छिल्का","हरहर की दाल"],
     Shabji: ["टमाटर","मटर","गोबी","आलू","प्याज","बैंगन"],
-    Dairy: ["Ghee","पनीर","दूध","दही"],
-    Snacks: ["Biscuits","Chips","Samosa"],
-    Bathroom: ["Soap","Shampoo","Surf Excel","Vanish"]
+    Dairy: ["Ghee","पनीर","दूध","दही","चीनी"," चाय पत्ती"],
+    Snacks: ["Biscuit/बिस्कुट","Chips","Samosa","Poha/ पोहा","Maggy/ मैगी","Better bite Biscuite","Good-Day","पारले-जी","नमकीन बूंदी","भुजिया"],        
+    Bathroom: ["Soap","Shampoo","Surf excel","Vanish","Ezzy","Detol/डेटॉल साबुन","सफेद हार्पिक/white Harpik"]
   };
 
   /* ================= LOAD ITEMS ================= */
