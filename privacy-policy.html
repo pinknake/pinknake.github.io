@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Highway Rush – Arcade Racing</title>
+  <style>
+    :root {
+      --bg: #0B1021;
+      --surface: #141B33;
+      --surface-elevated: #1C2544;
+      --border: #2B3763;
+      --orange: #FF5E1A;
+      --cyan: #00E5FF;
+      --gold: #FFCA28;
+      --green: #00E676;
+      --text-primary: #F6F8FF;
+      --text-secondary: #A7B3D6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: linear-gradient(180deg, var(--bg) 0%, #0E152B 50%, var(--bg) 100%);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+
+    .header {
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .badge-orange {
+      background: rgba(255, 94, 26, 0.16);
+      border: 1px solid rgba(255, 94, 26, 0.55);
+      color: var(--orange);
+    }
+
+    .badge-cyan {
+      background: rgba(0, 229, 255, 0.14);
+      border: 1px solid rgba(0, 229, 255, 0.5);
+      color: var(--cyan);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .summary-card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 18px;
+      margin-bottom: 16px;
+      border-radius: 20px;
+      background: var(--surface);
+      border: 1px solid rgba(0, 230, 118, 0.45);
+    }
+
+    .icon-circle {
+      flex: 0 0 38px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-green { background: rgba(0, 230, 118, 0.14); color: var(--green); }
+    .icon-cyan  { background: rgba(0, 229, 255, 0.14); color: var(--cyan); }
+    .icon-orange { background: rgba(255, 94, 26, 0.14); color: var(--orange); }
+    .icon-gold  { background: rgba(255, 202, 40, 0.14); color: var(--gold); }
+
+    .summary-label {
+      margin: 0 0 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green);
+    }
+
+    .summary-text {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+
+    .sections {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .section-card {
+      padding: 18px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .heading-cyan { color: var(--cyan); }
+    .heading-orange { color: var(--orange); }
+    .heading-gold { color: var(--gold); }
+    .heading-green { color: var(--green); }
+
+    .section-body {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 18px 12px 36px;
+      }
+
+      .header,
+      .summary-card,
+      .section-card {
+        padding: 15px;
+      }
+
+      .summary-card {
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="badge-row">
+        <span class="badge badge-orange">Arcade Racing</span>
+        <span class="badge badge-cyan">Offline Game</span>
+      </div>
+      <h1>PRIVACY POLICY</h1>
+      <p class="subtitle">Highway Rush – Arcade Racing (v2.0)</p>
+    </header>
+
+    <section class="summary-card" aria-label="Privacy at a glance">
+      <div class="icon-circle icon-green" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+        </svg>
+      </div>
+      <div>
+        <p class="summary-label">Privacy at a Glance</p>
+        <p class="summary-text">
+          Highway Rush – Arcade Racing is an offline-first racing game. It requires no sign-in, collects no personal data, includes no ads or analytics SDKs, and saves your game progress strictly on your device.
+        </p>
+      </div>
+    </section>
+
+    <div class="sections">
+      <section class="section-card">
+        <div class="section-head">
+          <div class="icon-circle icon-cyan" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.64 7c-.45-.34-4.93-4-11.64-4-1.5 0-2.89.19-4.15.48L18.18 13.8 23.64 7zm-6.6 8.22L3.27 1.44 2 2.72l2.05 2.06C1.91 5.76.59 6.82.36 7l11.63 14.49.01.01.01-.01 3.9-4.86 3.32 3.32 1.27-1.27-3.46-3.46z"/>
+            </svg>
+          </div>
+          <h2 class="heading-cyan">1. Offline Gameplay &amp; Permissions</h2>
+        </div>
+        <p class="section-body">
+          Highway Rush – Arcade Racing is designed to run completely offline. This version of the application does not declare network, location, camera, microphone, contacts, or external storage permissions in its Android manifest.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <div class="section-head">
+          <div class="icon-circle icon-orange" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+            </svg>
+          </div>
+          <h2 class="heading-orange">2. No Account or Login Required</h2>
+        </div>
+        <p class="section-body">
+          You can play immediately without registering an account, signing in, or providing a username, email address, or password. The game does not maintain user profiles or cloud accounts.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <div class="section-head">
+          <div class="icon-circle icon-gold" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7l-4-4zm-5 16c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm3-10H5V5h10v4z"/>
+            </svg>
+          </div>
+          <h2 class="heading-gold">3. Local On-Device Storage</h2>
+        </div>
+        <p class="section-body">
+          To remember your progress between sessions, the game stores the following gameplay records locally on your device using Android Preferences DataStore: total coins, best score, unlocked car IDs, currently selected car, total races, total distance driven, sound toggle, haptic feedback toggle, and steering control preference. This data stays on your device and is not uploaded to developer servers.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <div class="section-head">
+          <div class="icon-circle icon-cyan" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM4 12c0-4.42 3.58-8 8-8 1.85 0 3.55.63 4.9 1.69L5.69 16.9C4.63 15.55 4 13.85 4 12zm8 8c-1.85 0-3.55-.63-4.9-1.69L18.31 7.1C19.37 8.45 20 10.15 20 12c0 4.42-3.58 8-8 8z"/>
+            </svg>
+          </div>
+          <h2 class="heading-cyan">4. No Advertising or Analytics SDKs</h2>
+        </div>
+        <p class="section-body">
+          No third-party advertising networks, behavioral tracking tools, crash-reporting services, or analytics SDKs are integrated into this build of Highway Rush – Arcade Racing.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <div class="section-head">
+          <div class="icon-circle icon-green" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 17c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm6-9h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6h1.9c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm0 12H6V10h12v10z"/>
+            </svg>
+          </div>
+          <h2 class="heading-green">5. Personal Information</h2>
+        </div>
+        <p class="section-body">
+          Highway Rush – Arcade Racing does not intentionally collect, process, sell, or share any personal information or device identifiers with the developer or third parties.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <div class="section-head">
+          <div class="icon-circle icon-orange" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM8 9h8v10H8V9zm7.5-5l-1-1h-5l-1 1H5v2h14V4z"/>
+            </svg>
+          </div>
+          <h2 class="heading-orange">6. Removing or Resetting Stored Data</h2>
+        </div>
+        <p class="section-body">
+          You can erase your saved coins, best score, and unlocked cars at any time inside the app via Settings &rarr; Reset Progress. Uninstalling Highway Rush – Arcade Racing from your Android device removes its locally stored app data (unless you have system-level Android device backup enabled in your Android settings).
+        </p>
+      </section>
+
+      <section class="section-card">
+        <div class="section-head">
+          <div class="icon-circle icon-cyan" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z"/>
+            </svg>
+          </div>
+          <h2 class="heading-cyan">7. Contacting the Developer</h2>
+        </div>
+        <p class="section-body">
+          If you have questions or concerns about this Privacy Policy or how Highway Rush – Arcade Racing handles local game data, please contact the developer through the Developer Contact / App Support details shown on the official store listing page where you obtained this app.
+        </p>
+      </section>
+    </div>
+
+    <footer class="footer">
+      Highway Rush – Arcade Racing
+    </footer>
+  </main>
+</body>
+</html>
